@@ -114,7 +114,9 @@ npm run build
 
 ### Note
 
-Blunderify is a hobby project and not affiliated with chess.com. Engine: Stockfish 17.1 (GPLv3). Openings: Lichess (CC0). Pieces: Colin Burnett (CC BY SA 3.0). The program code is licensed under GPLv3 or later.
+**Open source hobby project.** You may use, change and share the code for free. If you publish a changed version, it has to stay open source too (GPLv3 or later).
+
+Blunderify is not affiliated with chess.com. Engine: Stockfish 17.1 (GPLv3). Openings: Lichess (CC0). Pieces: Colin Burnett (CC BY SA 3.0).
 
 [↑ Top](#blunderify)
 
@@ -185,7 +187,9 @@ npm run build
 
 ### Hinweis
 
-Blunderify ist ein Hobbyprojekt und gehört nicht zu chess.com. Engine: Stockfish 17.1 (GPLv3). Eröffnungen: Lichess (CC0). Figuren: Colin Burnett (CC BY SA 3.0). Der Programmcode steht unter GPLv3 oder neuer.
+**Open Source Hobbyprojekt.** Du darfst den Code kostenlos nutzen, ändern und weitergeben. Wenn du eine geänderte Version veröffentlichst, muss sie auch Open Source bleiben (GPLv3 oder neuer).
+
+Blunderify gehört nicht zu chess.com. Engine: Stockfish 17.1 (GPLv3). Eröffnungen: Lichess (CC0). Figuren: Colin Burnett (CC BY SA 3.0).
 
 [↑ Nach oben](#blunderify)
 
@@ -256,7 +260,9 @@ npm run build
 
 ### Nota
 
-Blunderify es un proyecto personal sin relación con chess.com. Motor: Stockfish 17.1 (GPLv3). Aperturas: Lichess (CC0). Piezas: Colin Burnett (CC BY SA 3.0). El código está bajo GPLv3 o posterior.
+**Proyecto personal de código abierto.** Puedes usar, cambiar y compartir el código gratis. Si publicas una versión modificada, también debe ser de código abierto (GPLv3 o posterior).
+
+Blunderify no tiene relación con chess.com. Motor: Stockfish 17.1 (GPLv3). Aperturas: Lichess (CC0). Piezas: Colin Burnett (CC BY SA 3.0).
 
 [↑ Arriba](#blunderify)
 
@@ -327,7 +333,9 @@ npm run build
 
 ### Remarque
 
-Blunderify est un projet perso sans lien avec chess.com. Moteur : Stockfish 17.1 (GPLv3). Ouvertures : Lichess (CC0). Pièces : Colin Burnett (CC BY SA 3.0). Le code est sous GPLv3 ou ultérieure.
+**Projet perso open source.** Tu peux utiliser, modifier et partager le code gratuitement. Si tu publies une version modifiée, elle doit aussi rester open source (GPLv3 ou ultérieure).
+
+Blunderify n'a aucun lien avec chess.com. Moteur : Stockfish 17.1 (GPLv3). Ouvertures : Lichess (CC0). Pièces : Colin Burnett (CC BY SA 3.0).
 
 [↑ Haut](#blunderify)
 
@@ -398,7 +406,9 @@ npm run build
 
 ### 说明
 
-Blunderify 是个人爱好项目，与 chess.com 无关。引擎：Stockfish 17.1 (GPLv3)。开局：Lichess (CC0)。棋子：Colin Burnett (CC BY SA 3.0)。程序代码采用 GPLv3 或更高版本。
+**开源爱好项目。** 你可以免费使用、修改和分享代码。若发布修改版本，也必须保持开源（GPLv3 或更高版本）。
+
+Blunderify 与 chess.com 无关。引擎：Stockfish 17.1 (GPLv3)。开局：Lichess (CC0)。棋子：Colin Burnett (CC BY SA 3.0)。
 
 [↑ 返回顶部](#blunderify)
 
@@ -469,6 +479,8 @@ npm run build
 
 ### 注意
 
-Blunderify は個人の趣味プロジェクトで、chess.com とは関係ありません。エンジン：Stockfish 17.1 (GPLv3)。定跡：Lichess (CC0)。駒：Colin Burnett (CC BY SA 3.0)。コードは GPLv3 以降です。
+**オープンソースの趣味プロジェクトです。** コードは無料で使用、変更、共有できます。変更版を公開する場合も、オープンソースのままにしてください（GPLv3 以降）。
+
+Blunderify は chess.com とは関係ありません。エンジン：Stockfish 17.1 (GPLv3)。定跡：Lichess (CC0)。駒：Colin Burnett (CC BY SA 3.0)。
 
 [↑ トップへ](#blunderify)
