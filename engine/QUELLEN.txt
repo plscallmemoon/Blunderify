@@ -1,0 +1,5 @@
+Stockfish 17.1, GPLv3, https://github.com/official-stockfish/Stockfish/tree/sf_17.1
+Eroeffnungen: https://github.com/lichess-org/chess-openings (CC0)
+Figuren: Colin Burnett, Wikimedia Commons, CC BY-SA 3.0, Farben angepasst
+chess.js: BSD-2-Clause, Jeff Hlywa
+Schriften: Bricolage Grotesque, Instrument Sans (SIL OFL 1.1)

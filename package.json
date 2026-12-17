@@ -1,0 +1,70 @@
+{
+ "name": "blunderify",
+ "version": "1.0.0",
+ "description": "Blunderify chess game analysis",
+ "author": "plscallmemoon",
+ "license": "GPL-3.0-or-later",
+ "main": "src/main.js",
+ "scripts": {
+  "start": "electron .",
+  "build": "electron-builder --win portable --x64"
+ },
+ "dependencies": {
+  "chess.js": "1.4.0"
+ },
+ "devDependencies": {
+  "electron": "^33.2.0",
+  "electron-builder": "^25.1.8",
+  "playwright": "^1.49.0",
+  "prettier": "^3.10.3",
+  "resedit": "^2.0.3"
+ },
+ "build": {
+  "appId": "Blunderify.Moon",
+  "productName": "Blunderify",
+  "copyright": "plscallmemoon",
+  "afterPack": "tools/afterpack.js",
+  "electronLanguages": [
+   "en-US",
+   "de"
+  ],
+  "files": [
+   "src/**/*",
+   "assets/**/*",
+   "build/icon.png",
+   "node_modules/chess.js/dist/cjs/**",
+   "node_modules/chess.js/package.json",
+   "package.json"
+  ],
+  "extraResources": [
+   {
+    "from": "engine/win/stockfish.exe",
+    "to": "engine/stockfish.exe"
+   },
+   {
+    "from": "engine/COPYING-Stockfish.txt",
+    "to": "engine/COPYING-Stockfish.txt"
+   },
+   {
+    "from": "engine/QUELLEN.txt",
+    "to": "engine/QUELLEN.txt"
+   }
+  ],
+  "win": {
+   "target": [
+    {
+     "target": "portable",
+     "arch": [
+      "x64"
+     ]
+    }
+   ],
+   "icon": "build/icon.ico",
+   "signAndEditExecutable": false
+  },
+  "portable": {
+   "artifactName": "Blunderify.exe"
+  },
+  "publish": null
+ }
+}

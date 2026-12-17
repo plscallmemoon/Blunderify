@@ -1,0 +1,1 @@
+Hier stockfish.exe ablegen. Wie das geht, steht in der README.
